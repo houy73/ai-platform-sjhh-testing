@@ -1,0 +1,54 @@
+﻿item_id,item_text
+1,Does the AI solution address a clearly defined clinical or operational need?
+2,"Does it augment, replace, or automate an existing workflow?"
+3,Does it fill a gap that current systems or human workflows cannot effectively address?
+4,Are clinical stakeholders aligned on the problem definition and the expected value?
+5,Is the use case aligned with the organization’s strategic goals?
+6,Are roles and responsibilities for decisions or actions influenced by AI clearly defined?
+7,"Does the system support clinical override, audit logging, and escalation for anomalies?"
+8,"Does the system support clinical override, audit logging, and escalation for anomalies?.1"
+9,Has a multidisciplinary AI oversight committee been established?
+10,"Are responsibilities for monitoring, updating, and deactivating the AI tool clearly defined?"
+11,Can the AI solution be piloted before full deployment?
+12,Are deactivation or sunset criteria clearly established?
+13,Does the AI solution address a clearly defined clinical or operational need?.1
+14,"What are the initial, operational, and long-term costs (e.g., licensing, support, maintenance)?"
+15,Is the solution vendor-developed or internally built?
+16,Are there viable lower-cost or open-source alternatives?
+17,"Does the solution offer measurable improvements in outcomes, efficiency, or cost savings?"
+18,Is the expected return on investment aligned with organizational goals?
+19,Is the procurement process transparent and compliant with institutional policies?
+20,Is there a plan to adapt the AI system to new use cases or policy changes?
+21,Can the model be scaled across other departments or hospitals?
+22,"Are evaluation metrics in place (before/after, qualitative and quantitative)?"
+23,Is there real-world evidence or peer-reviewed validation?
+24,"Are user satisfaction, clinical outcomes, and efficiency gains routinely monitored?"
+25,"Are the data sources accurate, complete, high-quality, and structured?"
+26,"Does the AI rely on sensitive health information, and has it been de-identified where appropriate?"
+27,"Are data-sharing agreements, access rights, and stewardship responsibilities clearly defined?"
+28,"Does the data follow FAIR principles (Findable, Accessible, Interoperable, Reusable)?"
+29,"Does the solution comply with applicable health privacy regulations (e.g., PHIPA)?"
+30,Are there mechanisms to minimize unnecessary data collection and restrict data use to specific clinical or operational purposes?
+31,Does it comply with institutional security and encryption standards?
+32,"Has the AI system undergone third-party security testing (e.g., penetration testing, threat modeling)?"
+33,"Are real-time monitoring, access controls, and incident response procedures in place?"
+34,"Can the system integrate with existing infrastructure (e.g., EHR, PACS, LIS) and comply with standards like HL7, FHIR, and SNOMED?"
+35,Does the hospital have the data infrastructure and access rights needed to run the AI solution effectively?
+36,Is local data representative of the data used to train and validate the AI model?
+37,"Can the AI system handle local data variability, missingness, or errors?"
+38,Is the reasoning behind AI-generated outputs accessible and understandable to clinical or operational users?
+39,Are there effective mechanisms to help users understand how specific decisions are made?
+40,"Are input data sources, model types, and decision rules clearly disclosed and documented?"
+41,Does the system avoid black-box decision-making in high-risk scenarios?
+42,Has the AI system demonstrated reliable performance in real-world healthcare environments?
+43,"Are uptime, support responsiveness, and version control well documented?"
+44,"Has the vendor provided case studies, benchmarks, or institutional references?"
+45,Can the solution be integrated into existing clinical systems with minimal disruption?
+46,"Is there a well-defined implementation roadmap (timelines, resource requirements)?"
+47,"Are deployment, training, and change management needs clearly defined and supported?"
+48,"Has the organization assessed infrastructure readiness (e.g., integration points, cloud vs. on-premises)?"
+49,Are known barriers from past pilots or deployments addressed?
+50,"Has the AI model been tested for performance across diverse populations (e.g., age, race, gender, socioeconomic status)?"
+51,Have fairness assessment findings led to improvements or ongoing monitoring?
+52,Are mitigation strategies in place and effective when bias or disparate impact is detected?
+53,Are fairness metrics tracked post-deployment?
