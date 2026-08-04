@@ -1455,7 +1455,7 @@ def main():
     ensure_dirs()
 
     st.title("Delphi Expert Survey")
-    st.markdown("Please rate the following 53 standards on a scale of 1-5, explain your reasoning in one complete English sentence, and provide one actionable English suggestion for each standard. This survey is non-anonymous; your name is required for record-keeping.")
+    st.markdown("Please rate the following 53 standards on a scale of 1-5 (1 = strongly disagree, 2 = somewhat disagree, 3 = neutral, 4 = somewhat agree, 5 = strongly agree), explain your reasoning in one complete English sentence, and provide one actionable English suggestion for each standard. This survey is non-anonymous; your name is required for record-keeping.")
 
     st.sidebar.header("Settings")
     uploaded = st.sidebar.file_uploader("Upload CSV/Excel with items (optional, defaults to Copy of Delphi_analysis_v4.xlsx)", type=['csv', 'xlsx', 'xls'])
